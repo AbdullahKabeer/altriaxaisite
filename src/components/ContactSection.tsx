@@ -12,20 +12,14 @@ export default function ContactSection() {
     const submit = async (e: FormEvent) => {
         e.preventDefault();
         setLoading(true);
-        try {
-            const res = await fetch('/api/leads', {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify(form)
-            });
-            if (res.ok) {
-                setSuccess(true);
-                setForm({ firstName: '', lastName: '', email: '', company: '', budget: '', message: '' });
-            }
-        } catch {
-            alert('Something went wrong');
-        }
-        setLoading(false);
+        
+        // For static deployment, simulate form submission
+        setTimeout(() => {
+            setSuccess(true);
+            setForm({ firstName: '', lastName: '', email: '', company: '', budget: '', message: '' });
+            setLoading(false);
+            console.log('Form data (demo):', form);
+        }, 1000);
     };
 
     return (

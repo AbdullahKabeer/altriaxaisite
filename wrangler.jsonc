@@ -2,6 +2,6 @@
   "name": "altriax",
   "compatibility_date": "2026-01-28",
   "assets": {
-    "directory": "./dist"
+    "directory": "./out"
   }
 }
